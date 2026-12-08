@@ -67,7 +67,8 @@ remote=$(git remote get-url origin 2>/dev/null || true)
 repo=$(basename "${remote:-$(git rev-parse --show-toplevel 2>/dev/null || pwd)}" .git)
 branch=$(git branch --show-current 2>/dev/null || true)
 thread=${thread:-${repo}/${branch:-no-branch}}
-state_file="${STATE_DIR}/$(tr -c 'A-Za-z0-9._-' '_' <<<"$thread").id"
+# Readable prefix plus a digest of the exact key, so keys that sanitize alike stay apart.
+state_file="${STATE_DIR}/$(tr -c 'A-Za-z0-9._-' '_' <<<"$thread" | cut -c1-80)-$(printf '%s' "$thread" | shasum -a 256 | cut -c1-16).id"
 mkdir -p "$STATE_DIR"
 
 payload=$(python3 -I - "$type" "$summary" "$thread" "$body" <<'PY'

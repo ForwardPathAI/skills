@@ -90,8 +90,10 @@ fi
 
 root=""
 [[ $fresh -eq 0 && "$type" != START && -s "$state_file" ]] && root=$(cat "$state_file")
-if [[ -n "$root" ]] && out=$(post "${BASE}/${root}/replies" 2>/dev/null); then
-  echo "$out"; exit
+if [[ -n "$root" ]]; then
+  if out=$(post "${BASE}/${root}/replies" 2>&1); then echo "$out"; exit; fi
+  # Open a new root only when Graph confirms the old one is gone; surface anything else.
+  grep -q '"code":"NotFound"' <<<"$out" || { echo "$out" >&2; exit 1; }
 fi
 out=$(post "$BASE")
 cut -f1 <<<"$out" > "$state_file"

@@ -1,26 +1,21 @@
 # Kickoff document layout
 
-How to lay out the two native Linear project documents. Section numbers match step 3 in [SKILL.md](SKILL.md).
+Two documents in the resolved Linear project, each standing on its own for its audience.
 
-## What goes where
+## Internal brief
 
-| Section | Internal page | Client page |
-| --- | --- | --- |
-| 1. Snapshot | Yes | Yes |
-| 2. Key dates | All milestones, [INT] marked | [EXT] only, without the prefix |
-| 3. What we need from the client | Yes, with sources | Yes |
-| 4. Open questions | Yes, with sources and what each unblocks | Yes, with what each unblocks |
-| 5. Success | Yes, with sources | Yes |
-| 6. Risks and mismatches | Yes | No |
-| 7. Agenda | Yes | Yes, first |
-| Sources | Yes, every source read and its link | No |
+Title: `<Client> kickoff (internal)`.
 
-The client page opens with the agenda, since it is what the room follows. The internal page opens with the snapshot and the top gaps to close before the call.
+1. **Internal, do not share**, then the kickoff date or the question that schedules it.
+2. **Before the call**: open tasks, per [CHECKLIST.md](CHECKLIST.md).
+3. **Already covered**: checked tasks. Omit an empty group.
+4. Links: client agenda, project milestones, and any record needed to close a task. Those records hold the milestone table, billing terms, and meeting notes.
 
-## Layout
+## Client agenda
 
-- One self-contained Markdown document per audience. Title: `<Client> kickoff`, with `(internal)` on the internal page and a visible "Internal, do not share" banner at its top.
-- Key dates as a timeline from kickoff to project completion, with today marked. Under it, the same dates as a table. Flagged dates stand out.
-- What we need and open questions as tables, sorted by due date. Each row has an empty status cell the team fills on the call.
-- Success criteria as a table: criterion, measure, target, baseline, signed off by. Gaps show as "to confirm", never blank.
-- It must print cleanly to PDF, since the client page is often sent after the call.
+Title: `<Client> kickoff`. In order: timeboxed agenda, snapshot, key dates, what we need, open questions, success.
+
+- Key dates: [EXT] only, prefix stripped, unconfirmed dates flagged.
+- What we need and open questions: sorted by due date, each row with an empty status cell for the call.
+- Success: measure, target, baseline, sign-off; gaps read "to confirm".
+- Tables and headings that print cleanly to PDF.

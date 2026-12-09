@@ -1,22 +1,15 @@
 # Pre-kickoff readiness checklist
 
-The internal "are we actually ready" list, for the top of the internal page. Where [QUESTIONS.md](QUESTIONS.md) turns gaps in what we know about the client into questions, this turns gaps in our own readiness into owned actions to close before the call.
+Use the topics below as prompts when reviewing evidence. Choose the outstanding decisions that matter for this kickoff and combine tasks that have the same outcome. Put blockers and other open actions first, then completed items. Use at most 10 checkboxes **in total** across both groups; use fewer when they suffice.
 
-A checked box is a claim about us, not about the client. It is only `✓` when a source proves it.
+Write each item as a native Markdown task on its own line:
 
-## States
+- [ ] **Action** — owner and due date. State what will close it. For an unconfirmed decision, name the person who can confirm it and when.
+- [x] **Completed outcome** — cite the evidence briefly. An explicit update from the team counts as evidence.
 
-- `✓` **Ready** — the sources prove it. Name the evidence in the row (Linear member, SOW section, document, Granola meeting and date).
-- `☐` **Open** — not proven. Every open item names an owner on our side, the action, and the date it is due before the call.
-- `?` **To confirm** — only a person can answer it. Name the person, and whether it is on the call or before it.
+On a rerun, read the saved tasks and the team's latest updates before changing them. Keep completed work checked. If a combined outcome still depends on an open action, leave it unchecked and acknowledge the completed part. Keep the client's questions in their agenda. Link to supporting detail instead of adding status tables, subtasks or duplicate summaries.
 
-Never mark `✓` from assumption, or from the project merely existing. When a whole group cannot be assessed from the sources, keep its items `?` with the person who can answer, and say so in the report — do not leave the group out and do not fill it with generic ticks.
-
-Drop an item that does not apply (no design role on a pure integration build) rather than marking it ready, and list the drops in the report.
-
-## The checklist
-
-Ownership first, then the plan, then the build approach, then dependencies, then the call itself.
+## Topics to consider
 
 ### Team and ownership
 
@@ -66,9 +59,3 @@ Ownership first, then the plan, then the build approach, then dependencies, then
 - Open questions prioritized: which must be answered on the call to start, which can wait for a date.
 - Success criteria drafted, so the call confirms them instead of inventing them.
 - A note-taker assigned, and a time within one working day to turn notes into decisions and follow-ups.
-
-## After building it
-
-Every `☐` and `?` is a to-do on our side, not a question for the client. When closing one needs the client, it also goes in **What we need from the client** or **Open questions** — say which on the checklist row.
-
-Open items that block the call come first on the page, then the rest by due date.

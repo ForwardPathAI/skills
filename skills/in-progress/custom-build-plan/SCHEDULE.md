@@ -90,6 +90,6 @@ Run these on every plan and re-plan. If one fails, show the clash and offer opti
 
 ## Re-plan after a slip
 
-1. Take the slip as working days between the missed milestone's planned date and its new date (the date it was hit, or the user's best estimate).
+1. Take the slip as working days between the missed milestone's current target date and its new date (the date it was hit, or the user's best estimate). Measure from the current target, not `Planned`: earlier re-plans already moved later dates for earlier slips.
 2. Shift every later milestone that depends on it by the slip. Keep every gap above; the POC buffer week (P + 1) may absorb up to 5 working days of a POC slip, and only if the user agrees.
 3. Leave hit milestones alone. Re-run the clash checks.

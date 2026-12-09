@@ -84,6 +84,6 @@ When the user wants dates moved (a client dependency landed late, the SOW change
 
 1. Shift per the re-plan rules in [SCHEDULE.md](SCHEDULE.md).
 2. Show old and new dates side by side, with the clash checks, and wait for a yes.
-3. save_milestone the new `targetDate` on each moved milestone. Leave `Planned` lines alone: they keep the baseline, so later runs still show the total slip. Add a line `Re-planned: <YYYY-MM-DD> — <reason>`.
+3. save_milestone the new `targetDate` on each moved milestone. Leave existing `Planned` lines alone: they keep the baseline, so later runs still show the total drift. A milestone with no `Planned` line gets `Planned: <its target date before this move>` first, so the baseline survives. Add a line `Re-planned: <YYYY-MM-DD> — <reason>`.
 4. If completion moved, update the project `targetDate`.
 5. Remind the user that the delivery team sends new [EXT] dates to the client in writing.

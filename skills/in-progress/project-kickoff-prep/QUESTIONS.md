@@ -1,66 +1,60 @@
 # Question bank
 
-Where kickoff questions come from. The bank is a prompt, not a checklist: ask a question only when the sources leave it open, and drop it when they answer it. Rewrite each kept question for this client, naming their systems, people, and dates. A page of generic questions tells the client we didn't read what they sent.
-
-Every kept question names what it unblocks: a milestone, a SOW deliverable, or a success criterion. A question that unblocks nothing is cut.
+A prompt, not a script. Keep a question only when the sources leave it open, and rewrite it for this client, naming their systems, people, and dates. Each kept question names what it unblocks (milestone, SOW deliverable, or success criterion); cut one that unblocks nothing.
 
 ## Per [EXT] milestone
 
-For each [EXT] milestone, check that we know:
-
-- who on the client side owns it, and who signs it off
-- what they hand us for it, and by when
-- what "done" means to them, in their words
-
-Each unknown is a question tied to that milestone.
+- Who owns it on their side, and who signs it off?
+- What do they hand us for it, and by when?
+- What does "done" mean to them?
 
 ## People and decisions
 
-- Who is the product owner, with the final say on scope and priority?
-- Who is our day-to-day contact, and who do we go to when they are out?
-- Who signs off wireframes, the POC review, UAT, and go-live?
-- Who else must see this before launch (IT, security, legal, compliance)?
-- Which channel do we use day to day (Teams, Slack, email), and what cadence of check-ins and demos suits them?
+- Product owner with the final say on scope and priority?
+- Day-to-day contact, and their backup?
+- Who signs off wireframes, POC, UAT, and go-live?
+- Who else must see it before launch (IT, security, legal, compliance)?
+- Channel (Teams, Slack, email) and cadence for check-ins and demos?
 
 ## Scope and priorities
 
-- If we could ship only one use case first, which one?
+- If only one use case ships first, which?
 - What is out of scope that they might still expect?
-- Which SOW items are must-haves and which are nice to have?
+- Which SOW items are must-haves?
 
 ## Users and workflow
 
-- Who uses this, and how many people?
-- How do they do this work today, and how long does it take?
-- Can we watch one real case, end to end?
+- Who uses it, and how many?
+- How is the work done today, and how long does it take?
+- Can we watch one real case end to end?
 
 ## Data and access
 
 - Which systems hold the data, and who grants access?
-- Can we get a real sample in the first week? Is a redacted copy needed?
-- Does the data hold PII or regulated data, and what rules apply?
-- How do users sign in (Entra ID, Google, other)?
+- A real sample in week one? Redacted?
+- PII or regulated data, and the rules that apply?
+- Sign-in: Entra ID, Google, other?
 
 ## Hosting and deployment
 
-- Do we host it, or does it run in their cloud or systems?
-- Is there a security review or change process, and how long does it take?
-- Who on their IT team deploys or approves the deploy?
+- We host, or their cloud?
+- Security review or change process, and its length?
+- Who deploys or approves the deploy?
 
 ## Dates and availability
 
-- Is there a date outside this project that drives ours (a launch, board meeting, season, contract end)?
-- Any blackout dates, holidays, or people away during the build or UAT?
-- Who tests during UAT, and have they blocked the time?
+- An outside date driving ours (launch, board meeting, season, contract end)?
+- Blackout dates or people away during build or UAT?
+- Who tests in UAT, and is their time blocked?
 
 ## Success and acceptance
 
-- How will you know, three months after go-live, that this worked?
+- Three months after go-live, how will you know it worked?
 - What do you measure today that should move, and what is it now?
-- How will UAT run: who tests, with which cases, and what counts as a pass?
+- How does UAT run: testers, cases, what counts as a pass?
 
 ## Support and handoff
 
 - Who owns the app after go-live?
-- Who needs training, and in what form?
-- What support do you expect after hypercare ends?
+- Who needs training, in what form?
+- What support after hypercare?

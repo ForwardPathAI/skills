@@ -1,13 +1,13 @@
 ---
 name: project-kickoff-prep
-description: Prepare a client project kickoff call from the Linear project, its SOW, and Granola calls with the client, as two pages - an internal prep page and a client-safe page to share on the call - covering key dates, what we need from the client, open questions, and what success looks like. Use when preparing for a kickoff call, drafting a kickoff agenda, or listing what to ask or get from a client before a build starts.
+description: Prepare a client project kickoff call from the Linear project, its SOW, and Granola calls with the client, as two documents in that Linear project (an internal brief and a client-safe agenda) covering key dates, what we need from the client, open questions, and what success looks like. Use when preparing for a kickoff call, drafting a kickoff agenda, or listing what to ask or get from a client before a build starts.
 ---
 
 # Project kickoff prep
 
 The kickoff call aligns the client's product team and ours on what is critical: the dates that matter, what we need from them and when, what is still open, and how we will both know the project worked. This skill turns what we already know into prep for that call, and turns every **gap** in what we know into a question for it.
 
-It writes two pages:
+It writes two native documents in the resolved Linear project:
 
 - **Internal page**: everything, for our team before the call. Holds [INT] milestones, risks, billing gates, and where each fact came from.
 - **Client page**: the share-safe subset, to screen-share or send. [EXT] dates, what we need from them, questions, success criteria, and the agenda.
@@ -17,7 +17,7 @@ It writes two pages:
 - **[INT] stays internal.** No [INT] milestone, internal note, risk, billing gate, estimate, or rate ever goes on the client page. When unsure whether a fact is client-safe, keep it internal.
 - **Gaps become questions.** A date, owner, measure, or dependency the sources leave open is a question on the page, never a guess.
 - **Cite sources.** Every date, commitment, and success criterion on the internal page names where it came from (milestone, SOW section, or Granola meeting and date).
-- **Read-only.** Write nothing to Linear, the SOW, or Granola, and never contact the client. The pages are the only output.
+- **Write scope.** Create or update only the two kickoff documents in the project. Treat other Linear records, the SOW, and Granola as read-only. Keep existing access settings and never contact the client.
 - If the Linear MCP fails or can't resolve the project to one match, stop and say so.
 
 ## Steps
@@ -60,13 +60,17 @@ Lay out both pages per [PAGES.md](PAGES.md). Before you publish, check the clien
 
 ### 5. Publish
 
-With an artifact tool, publish each page as its own private artifact. On a re-run for the same project, update the two artifacts from the last run in place, so links people already have keep working. Without one, write `kickoff-<project-slug>-internal.html` and `kickoff-<project-slug>-client.html` in the working directory.
+Use the internal and client titles in [PAGES.md](PAGES.md).
+
+1. List documents with `list_documents(projectId=<resolved project ID>)`, following pagination. Match each title within that project. If several match, ask which document to update.
+2. Save each document’s complete Markdown with `save_document`. For an existing match, pass its `id` to preserve its link. For a missing document, pass `project=<resolved project ID>`, `title`, and `content`. The client version is prepared for screen-sharing; publishing it in Linear does not authorize external sharing.
+3. Verify both documents appear in the project's document list. Read each back with `get_document`, confirm its content and audience, and retain its Linear URL. If a write has an uncertain outcome, re-list the project before retrying. If publishing fails, report which documents were saved and what remains.
 
 ### 6. Report
 
 Reply with:
 
-- both links or file paths, internal first
+- both verified Linear document links, internal first
 - counts: dates, things we need, open questions (on the call / later), success criteria
 - the top three gaps to close before the call, and who on our side can close them
 - milestones you marked internal because they had no prefix

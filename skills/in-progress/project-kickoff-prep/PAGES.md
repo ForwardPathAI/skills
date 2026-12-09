@@ -1,6 +1,6 @@
-# Pages
+# Kickoff document layout
 
-How to lay out the two kickoff pages. Section numbers match step 3 in [SKILL.md](SKILL.md).
+How to lay out the two native Linear project documents. Section numbers match step 3 in [SKILL.md](SKILL.md).
 
 ## What goes where
 
@@ -19,7 +19,7 @@ The client page opens with the agenda, since it is what the room follows. The in
 
 ## Layout
 
-- One self-contained page each. Title: `<Client> kickoff`, with `(internal)` on the internal page and a visible "Internal, do not share" banner at its top.
+- One self-contained Markdown document per audience. Title: `<Client> kickoff`, with `(internal)` on the internal page and a visible "Internal, do not share" banner at its top.
 - Key dates as a timeline from kickoff to project completion, with today marked. Under it, the same dates as a table. Flagged dates stand out.
 - What we need and open questions as tables, sorted by due date. Each row has an empty status cell the team fills on the call.
 - Success criteria as a table: criterion, measure, target, baseline, signed off by. Gaps show as "to confirm", never blank.
